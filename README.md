@@ -2,6 +2,9 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
+<img width="1365" height="736" alt="image" src="https://github.com/user-attachments/assets/26252704-79f8-4624-a6b0-3154a926210d" />
+
+
 
 
 is a fast, efficient, and feature-rich PDF document reader built using Python, the modern GUI library PySide6, and powered by the QtPdf rendering engine. It is designed to provide a seamless PDF reading experience with a focus on performance and a customizable user interface.
